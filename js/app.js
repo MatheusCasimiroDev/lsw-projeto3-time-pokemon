@@ -27,7 +27,7 @@ formulario.addEventListener("submit", event => {
   };
 
   itens.push(novoPokemon);
-
+  salvarItens(itens);
   renderizar(itens);
   formulario.reset();
   mostrarMensagem(`${nome} foi cadastrado com sucesso!`, "sucesso");
@@ -60,3 +60,10 @@ function aplicarFiltros() {
 
 campoBusca.addEventListener("input", aplicarFiltros);
 filtro.addEventListener("change", aplicarFiltros);
+
+function iniciar() {
+  itens = carregarItens() || ITENS_INICIAIS;
+  renderizar(itens);
+}
+
+iniciar();
