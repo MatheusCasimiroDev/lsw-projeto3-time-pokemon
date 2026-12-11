@@ -1,0 +1,190 @@
+:root {
+  --cor-primaria: #e3350d;
+  --cor-secundaria: #2a75bb;
+  --cor-destaque: #ffcb05;
+  --fundo: #f4f4f4;
+  --texto: #222222;
+  --superficie: #ffffff;
+  --borda: #d0d0d0;
+}
+
+body.tema-escuro {
+  --fundo: #1c1c1c;
+  --texto: #f1f1f1;
+  --superficie: #2b2b2b;
+  --borda: #444444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--cor-primaria);
+  color: #ffffff;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--cor-destaque);
+  color: #222222;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.erro,
+.sucesso {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.erro {
+  background: #fde7e9;
+  color: #b00020;
+}
+
+.sucesso {
+  background: #e6f4ea;
+  color: #1b5e20;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+form h2 {
+  margin: 0 0 0.5rem;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 0.5rem;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background: var(--superficie);
+  color: var(--texto);
+  font-family: inherit;
+}
+
+form button {
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--cor-secundaria);
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+#campo-busca {
+  flex: 1;
+  min-width: 180px;
+}
+
+#contador {
+  margin: 0;
+  font-weight: bold;
+}
+
+#lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-top: 4px solid var(--cor-secundaria);
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 0 0 0.5rem;
+}
+
+.card p {
+  margin: 0.25rem 0;
+}
+
+.card div {
+  margin-top: 0.75rem;
+}
+
+.card button {
+  padding: 0.4rem 0.8rem;
+  margin-right: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-alternar {
+  background: var(--cor-destaque);
+  color: #222222;
+}
+
+.btn-remover {
+  background: var(--cor-primaria);
+  color: #ffffff;
+}
+
+.card--marcado {
+  border: 2px solid var(--cor-destaque);
+  box-shadow: 0 0 8px var(--cor-destaque);
+}
+
+footer {
+  padding: 1rem;
+  text-align: center;
+  background: var(--superficie);
+  border-top: 1px solid var(--borda);
+}
+
+.oculto {
+  display: none;
+}
