@@ -17,3 +17,21 @@ function carregarItens() {
     return null;
   }
 }
+
+function gravarCookie(nome, valor, dias) {
+  const validade = new Date(Date.now() + dias * 24 * 60 * 60 * 1000).toUTCString();
+  document.cookie = ${nome}=${encodeURIComponent(valor)}; expires=${validade}; path=/;
+}
+
+function lerCookie(nome) {
+  const partes = document.cookie.split("; ");
+
+  for (const parte of partes) {
+    const [chave, valor] = parte.split("=");
+    if (chave === nome) {
+      return decodeURIComponent(valor);
+    }
+  }
+
+  return null;
+}
