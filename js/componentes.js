@@ -46,3 +46,25 @@ function renderizar(dados) {
   });
   aplicarFiltros();
 }
+
+lista.addEventListener("click", event => {
+  const botao = event.target.closest("button");
+
+  if (!botao) {
+    return;
+  }
+
+  const card = botao.closest(".card");
+  const id = Number(card.dataset.id);
+  const acao = botao.dataset.acao;
+
+  if (acao === "remover") {
+    itens = itens.filter(pokemon => pokemon.id !== id);
+  } else if (acao === "alternar") {
+    const pokemon = itens.find(p => p.id === id);
+    pokemon.favorito = !pokemon.favorito;
+  }
+
+  salvarItens(itens);
+  renderizar(itens);
+});
