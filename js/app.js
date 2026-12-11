@@ -32,3 +32,31 @@ formulario.addEventListener("submit", event => {
   formulario.reset();
   mostrarMensagem(`${nome} foi cadastrado com sucesso!`, "sucesso");
 });
+
+function aplicarFiltros() {
+  const termo = campoBusca.value.trim().toLowerCase();
+  const categoria = filtro.value;
+  const cards = lista.querySelectorAll(".card");
+  let encontrados = 0;
+
+  cards.forEach(card => {
+    const titulo = card.querySelector("h3").textContent.toLowerCase();
+    const mostrar =
+      titulo.includes(termo) &&
+      (categoria === "todos" || categoria === card.dataset.categoria);
+
+    card.classList.toggle("oculto", !mostrar);
+
+    if (mostrar) {
+      encontrados++;
+    }
+  });
+
+  contador.textContent =
+    encontrados === 1
+      ? "1 pokémon encontrado"
+      : `${encontrados} pokémons encontrados`;
+}
+
+campoBusca.addEventListener("input", aplicarFiltros);
+filtro.addEventListener("change", aplicarFiltros);
