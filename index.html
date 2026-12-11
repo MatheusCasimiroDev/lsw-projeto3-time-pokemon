@@ -7,6 +7,60 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <header>
+    <h1>Time Pokémon</h1>
+    <button type="button" id="btn-tema">Alternar tema</button>
+  </header>
+
+  <main>
+    <p id="mensagem"></p>
+
+    <form id="form-cadastro">
+      <h2>Cadastrar Pokémon</h2>
+
+      <label for="campo-nome">Nome</label>
+      <input type="text" id="campo-nome" placeholder="Ex.: Pikachu">
+
+      <label for="campo-apelido">Apelido</label>
+      <input type="text" id="campo-apelido" placeholder="Ex.: Faísca">
+
+      <label for="campo-tipo">Tipo</label>
+      <select id="campo-tipo">
+        <option value="">Selecione o tipo</option>
+        <option value="fogo">Fogo</option>
+        <option value="agua">Água</option>
+        <option value="planta">Planta</option>
+        <option value="eletrico">Elétrico</option>
+        <option value="psiquico">Psíquico</option>
+      </select>
+
+      <label for="campo-nivel">Nível</label>
+      <input type="number" id="campo-nivel" min="1" max="100" placeholder="1 a 100">
+
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <section class="controles">
+      <input type="text" id="campo-busca" placeholder="Buscar pelo nome">
+
+      <select id="filtro" aria-label="Filtrar por tipo">
+        <option value="todos">Todos os tipos</option>
+        <option value="fogo">Fogo</option>
+        <option value="agua">Água</option>
+        <option value="planta">Planta</option>
+        <option value="eletrico">Elétrico</option>
+        <option value="psiquico">Psíquico</option>
+      </select>
+
+      <p id="contador"></p>
+    </section>
+
+    <section id="lista"></section>
+  </main>
+
+  <footer>
+    <p>Time Pokémon — Matheus, Miranda e Josenildo</p>
+  </footer>
 
   <script src="js/elementos.js"></script>
   <script src="js/dados.js"></script>
