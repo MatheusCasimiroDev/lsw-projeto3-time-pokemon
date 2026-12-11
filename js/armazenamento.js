@@ -20,7 +20,7 @@ function carregarItens() {
 
 function gravarCookie(nome, valor, dias) {
   const validade = new Date(Date.now() + dias * 24 * 60 * 60 * 1000).toUTCString();
-  document.cookie = ${nome}=${encodeURIComponent(valor)}; expires=${validade}; path=/;
+  document.cookie = `${nome}=${encodeURIComponent(valor)}; expires=${validade}; path=/`;
 }
 
 function lerCookie(nome) {
