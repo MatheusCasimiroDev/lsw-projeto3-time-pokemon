@@ -19,7 +19,7 @@ Sistema web de cadastro e consulta de Pokémon, desenvolvido em grupo para o **P
 
 ## Figma
 
-Ainda para adicionar.
+https://www.figma.com/design/yLM1I1HrR9wu81kaopi1FW/Time-Pokemon?node-id=0-1&m=dev&t=OLeTkUvJcS7K7apU-1
 
 ## Como executar
 
